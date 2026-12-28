@@ -1,8 +1,8 @@
 class Ftop < Formula
   desc "Top for Human Beings"
   homepage "https://github.com/walles/ftop"
-  url "https://github.com/walles/ftop/archive/refs/tags/v0.0.27.tar.gz"
-  sha256 "2d49057d8e277111c810d7e43d52953c1cff239093b22eca5759d6348b6291e9"
+  url "https://github.com/walles/ftop/archive/refs/tags/v0.0.28.tar.gz"
+  sha256 "1c59b5653ba7ba5566267feb75bbf1cd445ac262cc4f53b82c4771deb778bb48"
   license "MIT"
   head "https://github.com/walles/ftop.git", branch: "main"
 
